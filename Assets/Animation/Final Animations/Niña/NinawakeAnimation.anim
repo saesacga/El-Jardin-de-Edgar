@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!74 &7400000
+AnimationClip:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: NinawakeAnimation
+  serializedVersion: 6
+  m_Legacy: 0
+  m_Compressed: 0
+  m_UseHighQualityCurve: 1
+  m_RotationCurves: []
+  m_CompressedRotationCurves: []
+  m_EulerCurves: []
+  m_PositionCurves: []
+  m_ScaleCurves: []
+  m_FloatCurves: []
+  m_PPtrCurves:
+  - curve:
+    - time: 0
+      value: {fileID: 21300000, guid: 06b6738b0dd833a4baa54cf642b0447b, type: 3}
+    - time: 0.5555556
+      value: {fileID: 21300000, guid: 111e5cf17e87fff4e92ba7bcec0999ac, type: 3}
+    - time: 1
+      value: {fileID: 21300000, guid: 989431d5ee80e81478fd70a56b14b979, type: 3}
+    - time: 1.4444444
+      value: {fileID: 21300000, guid: e93f932d80012cb4288a51b71b795c06, type: 3}
+    - time: 2.2222223
+      value: {fileID: 21300000, guid: e969fae0691f2bf49b689bb16c4d4ea1, type: 3}
+    - time: 2.7777777
+      value: {fileID: 21300000, guid: d2b5e16c18bac1b48a0bdb44ed357352, type: 3}
+    - time: 2.8888888
+      value: {fileID: 21300000, guid: 09ebfea9ba1d5e94c843cde6090b1c4d, type: 3}
+    - time: 3.2222223
+      value: {fileID: 21300000, guid: e25c899c36b84fe4bb78a83e56ab29f1, type: 3}
+    - time: 3.6666667
+      value: {fileID: 21300000, guid: 41aa147d3c202d14e92f057905d9d067, type: 3}
+    - time: 4
+      value: {fileID: 21300000, guid: e25c899c36b84fe4bb78a83e56ab29f1, type: 3}
+    - time: 4.4444447
+      value: {fileID: 21300000, guid: c7bdd1b6b491533478348e9a01b1a2f7, type: 3}
+    - time: 4.5555553
+      value: {fileID: 21300000, guid: eda5f651c14f5404aa515d7102ef7a82, type: 3}
+    - time: 5
+      value: {fileID: 21300000, guid: 9725801d0ef419e46acc756dba214a0e, type: 3}
+    - time: 5.111111
+      value: {fileID: 21300000, guid: 35e1b5e406b36ad4287a3da94615885c, type: 3}
+    attribute: m_Sprite
+    path: 
+    classID: 212
+    script: {fileID: 0}
+  m_SampleRate: 9
+  m_WrapMode: 0
+  m_Bounds:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  m_ClipBindingConstant:
+    genericBindings:
+    - serializedVersion: 2
+      path: 0
+      attribute: 0
+      script: {fileID: 0}
+      typeID: 212
+      customType: 23
+      isPPtrCurve: 1
+    pptrCurveMapping:
+    - {fileID: 21300000, guid: 06b6738b0dd833a4baa54cf642b0447b, type: 3}
+    - {fileID: 21300000, guid: 111e5cf17e87fff4e92ba7bcec0999ac, type: 3}
+    - {fileID: 21300000, guid: 989431d5ee80e81478fd70a56b14b979, type: 3}
+    - {fileID: 21300000, guid: e93f932d80012cb4288a51b71b795c06, type: 3}
+    - {fileID: 21300000, guid: e969fae0691f2bf49b689bb16c4d4ea1, type: 3}
+    - {fileID: 21300000, guid: d2b5e16c18bac1b48a0bdb44ed357352, type: 3}
+    - {fileID: 21300000, guid: 09ebfea9ba1d5e94c843cde6090b1c4d, type: 3}
+    - {fileID: 21300000, guid: e25c899c36b84fe4bb78a83e56ab29f1, type: 3}
+    - {fileID: 21300000, guid: 41aa147d3c202d14e92f057905d9d067, type: 3}
+    - {fileID: 21300000, guid: e25c899c36b84fe4bb78a83e56ab29f1, type: 3}
+    - {fileID: 21300000, guid: c7bdd1b6b491533478348e9a01b1a2f7, type: 3}
+    - {fileID: 21300000, guid: eda5f651c14f5404aa515d7102ef7a82, type: 3}
+    - {fileID: 21300000, guid: 9725801d0ef419e46acc756dba214a0e, type: 3}
+    - {fileID: 21300000, guid: 35e1b5e406b36ad4287a3da94615885c, type: 3}
+  m_AnimationClipSettings:
+    serializedVersion: 2
+    m_AdditiveReferencePoseClip: {fileID: 0}
+    m_AdditiveReferencePoseTime: 0
+    m_StartTime: 0
+    m_StopTime: 5.2222223
+    m_OrientationOffsetY: 0
+    m_Level: 0
+    m_CycleOffset: 0
+    m_HasAdditiveReferencePose: 0
+    m_LoopTime: 0
+    m_LoopBlend: 0
+    m_LoopBlendOrientation: 0
+    m_LoopBlendPositionY: 0
+    m_LoopBlendPositionXZ: 0
+    m_KeepOriginalOrientation: 0
+    m_KeepOriginalPositionY: 1
+    m_KeepOriginalPositionXZ: 0
+    m_HeightFromFeet: 0
+    m_Mirror: 0
+  m_EditorCurves: []
+  m_EulerEditorCurves: []
+  m_HasGenericRootTransform: 0
+  m_HasMotionFloatCurves: 0
+  m_Events: []

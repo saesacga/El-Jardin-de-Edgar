@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73690c7e26a954c0aa712ed8f7274bf3, type: 3}
+  m_Name: Vial de vidrio
+  m_EditorClassIdentifier: 
+  itemOwned: 0
+  itemName: Vial de vidrio
+  itemIcon: {fileID: 21300000, guid: fe31870629f34c84fb8b7af75e934c7c, type: 3}
+  itemCursor: {fileID: 2800000, guid: e2e17e8c6e81ed848b8ccc60b442b594, type: 3}
+  hotspotCursor: {x: 32, y: 32}
+  itemCursorInteractable: {fileID: 2800000, guid: 8a36db26c861e7441ac6a5cb0386acd9,
+    type: 3}
+  combinable: 1
+  combinableItems: []
+  successBlockNames: []
+  failBlockName: fail

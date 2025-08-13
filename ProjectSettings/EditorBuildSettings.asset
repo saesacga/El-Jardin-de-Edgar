@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/NuevoJuego.unity
+    guid: 23eb55a9f9cac4932a4a6b553c896c25
+  - enabled: 1
+    path: Assets/Scenes/Zona1_Inicial.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/Zona2_HA.unity
+    guid: 90a392a8ca3bb4aac9919e57f29b4658
+  - enabled: 1
+    path: Assets/Scenes/Zona3_Alessandra.unity
+    guid: b124f04e181344012b014e9663417845
+  - enabled: 1
+    path: Assets/Scenes/Zona4_Heat.unity
+    guid: 09ea3cda395be43e3b85ccf0a0b25bed
+  - enabled: 1
+    path: Assets/Scenes/Zona5_Lily.unity
+    guid: 3c4c35a51162a42c69ffe6711e807d04
+  - enabled: 1
+    path: Assets/Scenes/Zona6_LAU.unity
+    guid: eb2e33db3394e4262bd0eb8124d679b5
+  - enabled: 1
+    path: Assets/Scenes/Zona7_Aurora.unity
+    guid: 71a79e03a178c46eaae7adc4b608c4d0
+  - enabled: 1
+    path: Assets/Scenes/Zona8_Urion.unity
+    guid: 2539b225f5da44b6a9d2bb3aceb3ae50
+  - enabled: 1
+    path: Assets/Scenes/Zona9_Daren.unity
+    guid: 1ff7d2d6aa25643cf852b88933a088ea
+  - enabled: 1
+    path: Assets/Scenes/Zona10_Graeme.unity
+    guid: c6a00a568cac04ce0992a9cbc01a1098
+  - enabled: 1
+    path: Assets/Scenes/Zona11_DGH.unity
+    guid: 4df5eeeda40a34ebbbf2f378ba94ec76
+  - enabled: 1
+    path: Assets/Scenes/Zona12_AG.unity
+    guid: 77fa165f0dfb54155879505872887f5e
+  - enabled: 1
+    path: Assets/Scenes/Zona13_Galileo.unity
+    guid: ac260ce44eaa542809a9cc0d284a94da
+  - enabled: 1
+    path: Assets/Scenes/Zona14_GraemeSP.unity
+    guid: 8bba17bfda72a49b8aad24016a74d86b
+  - enabled: 1
+    path: Assets/Scenes/Final1.unity
+    guid: 305332e9800780846ab58b9c2ebbdc7f
+  - enabled: 1
+    path: Assets/Scenes/Final2.unity
+    guid: 891b96e90e7b9cd4dbc43fd6e6a14ff6
+  m_configObjects: {}

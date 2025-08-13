@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73690c7e26a954c0aa712ed8f7274bf3, type: 3}
+  m_Name: Dije de girasol
+  m_EditorClassIdentifier: 
+  itemOwned: 0
+  itemName: Dije de girasol
+  itemIcon: {fileID: 21300000, guid: bd192d76aab18af49a0d1dc4d5890ace, type: 3}
+  itemCursor: {fileID: 2800000, guid: c3ddf27d43ccde746b66477ff0460e5b, type: 3}
+  hotspotCursor: {x: 32, y: 32}
+  itemCursorInteractable: {fileID: 2800000, guid: a0a510726a422f447b50c24bd1da5981,
+    type: 3}
+  combinable: 1
+  combinableItems: []
+  successBlockNames: []
+  failBlockName: fail

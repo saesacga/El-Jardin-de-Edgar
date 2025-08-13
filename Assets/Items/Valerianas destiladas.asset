@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73690c7e26a954c0aa712ed8f7274bf3, type: 3}
+  m_Name: Valerianas destiladas
+  m_EditorClassIdentifier: 
+  itemOwned: 0
+  itemName: Valerianas destiladas
+  itemIcon: {fileID: 21300000, guid: 2dd04e916e4df484e9100439b2cd8d5b, type: 3}
+  itemCursor: {fileID: 2800000, guid: 7993951773a71ad428c1d296c5b10c14, type: 3}
+  hotspotCursor: {x: 32, y: 32}
+  itemCursorInteractable: {fileID: 2800000, guid: 395ec115c6e259446a1cde0dc34a5e95,
+    type: 3}
+  combinable: 1
+  combinableItems: []
+  successBlockNames: []
+  failBlockName: fail

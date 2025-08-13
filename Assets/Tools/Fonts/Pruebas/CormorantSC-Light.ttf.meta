@@ -1,0 +1,25 @@
+fileFormatVersion: 2
+guid: e956f9d255ad34848b13198aac081980
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: Cormorant SC
+  fontNames:
+  - Cormorant SC
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 27b23f060cbfd433182342e7f868989e, type: 3}
+  - {fileID: 12800000, guid: 47f580d82295f462ebd86ccb9b972cd3, type: 3}
+  - {fileID: 12800000, guid: b616695afb1f44c1d87a908f2c78e171, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
